@@ -12,21 +12,75 @@ h1, h2{
     font-weight: normal;
 }
 
-h1{
-    border: 0;
-    clip: rect(0 0 0 0);
-    height: 1px;
-    margin: -1px;
-    overflow: hidden;
-    padding: 0;
-    position: absolute;
-    width: 1px;
+/*
+FONTS: Bebas Neue (2014), self-hosted from /fonts (SIL Open Font License, see fonts/OFL.txt).
+Use font-family: "Bebas Neue" with one of these weights:
+    100 Thin, 200 Light, 300 Book, 400 Regular, 700 Bold
+Browsers only download the weights a page actually uses.
+*/
+
+@font-face{
+    font-family: "Bebas Neue";
+    src: url('../fonts/bebas-neue-thin.woff2') format('woff2');
+    font-weight: 100;
+    font-display: swap;
+}
+
+@font-face{
+    font-family: "Bebas Neue";
+    src: url('../fonts/bebas-neue-light.woff2') format('woff2');
+    font-weight: 200;
+    font-display: swap;
+}
+
+@font-face{
+    font-family: "Bebas Neue";
+    src: url('../fonts/bebas-neue-book.woff2') format('woff2');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face{
+    font-family: "Bebas Neue";
+    src: url('../fonts/bebas-neue-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face{
+    font-family: "Bebas Neue";
+    src: url('../fonts/bebas-neue-bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
 }
 
 #header .logo{
-    width: 300px;
-    margin-bottom: -30px;
-    margin-left: -45px;
+    margin: 0;
+    margin-bottom: 10px;
+    font-family: "Bebas Neue", "Roboto Condensed", sans-serif;
+    text-transform: uppercase;
+}
+
+/* sizes, tracking and gap fitted pixel-for-pixel to img/2026_logo.png:
+   TIFFANY 179x51px, THORESON 178x41px, 5px apart */
+.logo span{
+    display: block;
+    line-height: 0.71;  /* line box = Bebas Neue's cap height, so margin-top is the visible gap */
+}
+
+.logo-first{
+    font-weight: 400;  /* Regular */
+    font-size: 73px;
+    letter-spacing: 0.010em;
+    color: white;
+}
+
+.logo-last{
+    font-weight: 300;  /* Book */
+    font-size: 58px;
+    letter-spacing: 0.015em;
+    margin-top: 5px;
+    color: #00a2d0;    /* sampled from 2026_logo.png */
 }
 
 h2{
@@ -62,10 +116,10 @@ h2{
     margin-bottom: 50px;
     padding: 0;
     width: 100%;
-    height: 400px;
-    background-image: url('../img/mountain_range.jpg');
-    background-attachment: fixed;
-    background-position: 0 -175px;
+    /* no fixed height: the header ends 20px below the subtitle (see #header-container) */
+    background-color: #0a0614; /* dark nebula colour, shows while the image loads */
+    background-image: url('../img/optimized/nebula_header.webp');
+    background-position: center;
     background-size: cover;
 }
 
@@ -73,12 +127,101 @@ h2{
     margin: 0;
     padding: 0;
     padding-top: 40px;
+    padding-bottom: 20px;
+}
+
+/* the row gets the space above it, not the subtitle, so the icons stay centred on the text;
+   the 20px padding above is the whole gap below */
+.header-subtitle{
+    margin-top: 20px;
+}
+
+.header-subtitle h2{
+    margin: 0;
 }
 
 .header-content{
     width: 800px;
     max-width: 800px;
     margin: auto;
+}
+
+/*
+TABS
+*/
+
+#tabs{
+    width: 800px;
+    margin: auto;
+    margin-bottom: 60px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+#tabs a{
+    flex: 1;
+    padding: 8px;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: large;
+    color: white;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+}
+
+#tabs a:hover{
+    border-bottom-color: rgba(255, 255, 255, 0.5);
+}
+
+#tabs a.active{
+    border-bottom-color: white;
+}
+
+/*
+CONTACT
+*/
+
+.contact-list{
+    list-style: none;
+    padding: 0;
+    text-align: center;
+    font-size: x-large;
+}
+
+.contact-list li{
+    margin-bottom: 30px;
+}
+
+.contact-list a{
+    color: white;
+    text-decoration: none;
+}
+
+.contact-list a:hover{
+    text-decoration: underline;
+}
+
+.contact-list img{
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+.contact-list .cv:hover{
+    text-decoration: none;
+}
+
+/* subtitle on the left, LinkedIn/ArtStation icons on the right, same line */
+.header-subtitle{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-links{
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
 #content{

@@ -28,6 +28,7 @@
         <script src="lightbox/js/lightbox-plus-jquery.min.js"></script>
 
         <script src="js/murmurhash.js"></script>
+        <script src="js/tabs.js"></script>
 
         <script>
             async function checkPassword(){
@@ -97,23 +98,33 @@
         <div id="header">
             <div id="header-container">
                 <div class="header-content">
-                    <img class="logo" src="./img/name_image_website.png"/>
-                    <h1>Tiffany Thoreson</h1>
+                    <h1 class="logo">
+                        <span class="logo-first">Tiffany</span>
+                        <span class="logo-last">Thoreson</span>
+                    </h1>
                 </div>
                 <hr class="fullhr"></hr>
-                <div class="header-content">
-                    <h2>CG Generalist & Matte Painter</h2>
-                    <a href="https://www.linkedin.com/in/tiffany-thoreson-0b995745/"><img src="./img/linkedin.png" style="width: 34px; height: 30px;"></img></a>
-
-                    <a href="https://ipsum.artstation.com/"><img src="./img/artstation_logo.png" style="width: 30px; height: 30px;"></img></a>
-
-                    <a href="resume/Resume2026_TiffanyThoreson.pdf" class='cv'>CV</a>
-
+                <div class="header-content header-subtitle">
+                    <h2>CG Generalist & Digital Matte Painter</h2>
+                    <div class="header-links">
+                        <a href="https://www.linkedin.com/in/tiffany-thoreson-0b995745/"><img src="./img/optimized/linkedin.webp" style="width: 34px; height: 30px;"></a>
+                        <a href="https://ipsum.artstation.com/"><img src="./img/optimized/artstation_logo.webp" style="width: 30px; height: 30px;"></a>
+                    </div>
                 </div>
             </div>
         </div>
 
+        <!-- Tabs: each link's #name matches a section's data-tab below. See js/tabs.js -->
+        <nav id="tabs">
+            <a href="#animation">3D Animation</a>
+            <a href="#vfx">VFX / DMP</a>
+            <a href="#art">Personal Art</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
         <div id="content">
+
+          <section class="tab" data-tab="animation">
 
             <div class="content-group">
                 <h3>Episodic 3D Animation</h3>
@@ -125,7 +136,7 @@
                         </div>
                     </div>
                     <div class="password-blocked">
-                        <img src="./img/reel-block-2025.png" />
+                        <img src="./img/optimized/reel-block-2025.webp" />
                     </div>
                 </div>
             </div>
@@ -135,28 +146,32 @@
 
                 <div class="poster-grid">
                     <div class="movie-poster">
-                        <img src="./img/show_icons_2025/spidey_thumb.png">
+                        <img src="./img/optimized/show_icons_2025/spidey_thumb.webp">
                         <h4>Spidey and His Amazing Friends (2021 - Present)</h4>
                     </div>
                     <div class="movie-poster">
-                        <img src="./img/show_icons_2025/zombies_thumb.png">
+                        <img src="./img/optimized/show_icons_2025/zombies_thumb.webp">
                         <h4>Zombies: The Re-Animated Series (2024 - Present)</h4>
                     </div>
                     <div class="movie-poster">
-                        <img src="./img/show_icons_2025/lps_thumb.png">
+                        <img src="./img/optimized/show_icons_2025/lps_thumb.webp">
                         <h4>LEGO Pixar: Bricktoons (2024)</h4>
                     </div>
                     <div class="movie-poster">
-                        <img src="./img/show_icons_2025/mlp_Thumb.png">
+                        <img src="./img/optimized/show_icons_2025/mlp_Thumb.webp">
                         <h4>My Little Pony: Make Your Mark (2022)</h4>
                     </div>
                     <div class="movie-poster">
-                        <img src="./img/show_icons_2025/lego_disney.jpg">
+                        <img src="./img/optimized/show_icons_2025/lego_disney.webp">
                         <h4>LEGO Disney Princess Villains Unite (2025)</h4>
                     </div>
 
                 </div>
             </div>
+
+          </section>
+
+          <section class="tab" data-tab="vfx">
 
             <div class="content-group">
                 <h3>Live Action VFX</h3>
@@ -170,74 +185,61 @@
 
                 <div class="poster-grid">
                     <div class="movie-poster">
-                        <img src="./img/posters/noelle.jpg">
+                        <img src="./img/optimized/posters/noelle.webp">
                         <h4>Noelle (2020)</h4>
                     </div>
                     <div class="movie-poster">
-                        <img src="./img/posters/dolittle.jpg">
+                        <img src="./img/optimized/posters/dolittle.webp">
                         <h4>Dolittle (2020)</h4>
                     </div>
                     <div class="movie-poster">
-                        <img src="./img/posters/adastra.jpg">
+                        <img src="./img/optimized/posters/adastra.webp">
                         <h4>Ad Astra (2019)</h4>
                     </div>
                     <div class="movie-poster">
-                        <img src="./img/captures/mp5.png">
+                        <img src="./img/optimized/captures/mp5.webp">
                         <h4>Detective Pikachu (2019)</h4>
                     </div>
                     <div class="movie-poster">
-                        <img src="./img/captures/mp4.png">
+                        <img src="./img/optimized/captures/mp4.webp">
                         <h4>Aquaman (2018)</h4>
                     </div>
                     <div class="movie-poster">
-                        <img src="./img/captures/mp3.png">
+                        <img src="./img/optimized/captures/mp3.webp">
                         <h4>Fifty Shades Freed (2018)</h4>
                     </div>
                     <div class="movie-poster">
-                        <img src="./img/captures/mp2.png">
+                        <img src="./img/optimized/captures/mp2.webp">
                         <h4>A Wrinkle in Time (2018)</h4>
                     </div>
                     <div class="movie-poster">
-                        <img src="./img/captures/mp1.png">
+                        <img src="./img/optimized/captures/mp1.webp">
                         <h4>Justice League (2017)</h4>
                     </div>
 
                 </div>
             </div>
 
-            <div class="content-group">
-                <h3>Short Films</h3>
+          </section>
 
-                <div class="poster-grid">
-
-                    <div class="movie-poster">
-                        <img src="./img/captures/sf1.png">
-                        <h4>One Way Trip (2016)</h4>
-                    </div>
-
-                    <div class="movie-poster">
-                        <img src="./img/captures/sf2.png">
-                        <h4>WoodMan (2017)</h4>
-                    </div>
-                </div>
-            </div>
+          <section class="tab" data-tab="art">
 
             <div class="content-group">
                 <h3>Personal Projects</h3>
 
                 <div class="wide-2-grid">
 
-                    <a href="./img/fullsize/prs1.jpg" data-lightbox="personal"><img src="./img/captures/prs1.png"></a>
-                    <a href="./img/fullsize/prs2.jpg" data-lightbox="personal"><img src="./img/captures/prs2.png"></a>
-                    <a href="./img/fullsize/prs3.png" data-lightbox="personal"><img src="./img/captures/prs3.png"></a>
-                    <a href="./img/fullsize/prs4.jpg" data-lightbox="personal"><img src="./img/captures/prs4.png"></a>
+                    <a href="./img/optimized/fullsize/prs1.webp" data-lightbox="personal"><img src="./img/optimized/captures/prs1.webp"></a>
+                    <a href="./img/optimized/fullsize/prs2.webp" data-lightbox="personal"><img src="./img/optimized/captures/prs2.webp"></a>
+                    <a href="./img/optimized/fullsize/prs3.webp" data-lightbox="personal"><img src="./img/optimized/captures/prs3.webp"></a>
+                    <a href="./img/optimized/fullsize/prs4.webp" data-lightbox="personal"><img src="./img/optimized/captures/prs4.webp"></a>
                 </div>
 
                 <div class="tall-4-grid">
-                    <a href="./img/fullsize/prs5.jpg" data-lightbox="personal"><img src="./img/captures/prs5.png"></a>
-                    <a href="./img/fullsize/prs6.jpg" data-lightbox="personal"><img src="./img/captures/prs6.png"></a>
-                    <a href="./img/fullsize/prs7.jpg" data-lightbox="personal"><img src="./img/captures/prs7.png"></a>
-                    <img src="./img/captures/prs8.png">
+                    <a href="./img/optimized/fullsize/prs5.webp" data-lightbox="personal"><img src="./img/optimized/captures/prs5.webp"></a>
+                    <a href="./img/optimized/fullsize/prs6.webp" data-lightbox="personal"><img src="./img/optimized/captures/prs6.webp"></a>
+                    <a href="./img/optimized/fullsize/prs7.webp" data-lightbox="personal"><img src="./img/optimized/captures/prs7.webp"></a>
+                    <img src="./img/optimized/captures/prs8.webp">
                 </div>
             </div>
 
@@ -245,15 +247,15 @@
                 <h3>Inktober Daily Drawings</h3>
 
                 <div class="square-4-grid">
-                    <a href="./img/speed_sketch_2025/coffee.jpg" data-lightbox="inktober"><img src="./img/speed_sketch_2025/coffee.jpg"></a>
-                    <a href="./img/speed_sketch_2025/ethereal.png" data-lightbox="inktober"><img src="./img/speed_sketch_2025/ethereal.png"></a>
-                    <a href="./img/speed_sketch_2025/candle.jpg" data-lightbox="inktober"><img src="./img/speed_sketch_2025/candle.jpg"></a>
-                    <a href="./img/speed_sketch_2025/wheat.jpg" data-lightbox="inktober"><img src="./img/speed_sketch_2025/wheat.jpg"></a>
-                    <a href="./img/speed_sketch_2025/swamp.jpg" data-lightbox="inktober"><img src="./img/speed_sketch_2025/swamp.jpg"></a>
-                    <a href="./img/speed_sketch_2025/dead.jpg" data-lightbox="inktober"><img src="./img/speed_sketch_2025/dead.jpg"></a>
-                    <a href="./img/speed_sketch_2025/growth.png" data-lightbox="inktober"><img src="./img/speed_sketch_2025/growth.png"></a>
-                    <a href="./img/speed_sketch_2025/sword.jpg" data-lightbox="inktober"><img src="./img/speed_sketch_2025/sword.jpg"></a>
-                    <a href="./img/speed_sketch_2025/plague.png" data-lightbox="inktober"><img src="./img/speed_sketch_2025/plague.png"></a>
+                    <a href="./img/optimized/speed_sketch_2025/coffee.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/coffee.webp"></a>
+                    <a href="./img/optimized/speed_sketch_2025/ethereal.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/ethereal.webp"></a>
+                    <a href="./img/optimized/speed_sketch_2025/candle.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/candle.webp"></a>
+                    <a href="./img/optimized/speed_sketch_2025/wheat.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/wheat.webp"></a>
+                    <a href="./img/optimized/speed_sketch_2025/swamp.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/swamp.webp"></a>
+                    <a href="./img/optimized/speed_sketch_2025/dead.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/dead.webp"></a>
+                    <a href="./img/optimized/speed_sketch_2025/growth.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/growth.webp"></a>
+                    <a href="./img/optimized/speed_sketch_2025/sword.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/sword.webp"></a>
+                    <a href="./img/optimized/speed_sketch_2025/plague.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/plague.webp"></a>
                 </div>
             </div>
 
@@ -261,28 +263,28 @@
                 <h3>Graphic Design</h3>
 
                 <div class="wide-2-grid">
-                    <a href="./img/graphic_designs/grf1.jpg" data-lightbox="promo" class="graphic-design-lightbox">
+                    <a href="./img/optimized/graphic_designs/grf1.webp" data-lightbox="promo" class="graphic-design-lightbox">
                         <div class="graphic-design">
-                            <img src="./img/graphic_designs/grf1.jpg">
+                            <img src="./img/optimized/graphic_designs/grf1.webp">
                             <h4>Branding &amp; Promotional Items</h4>
                         </div>
                     </a>
 
-                    <a href="./img/graphic_designs/grf2.jpg" data-lightbox="mag" class="graphic-design-lightbox">
+                    <a href="./img/optimized/graphic_designs/grf2.webp" data-lightbox="mag" class="graphic-design-lightbox">
                         <div class="graphic-design">
-                            <img src="./img/graphic_designs/grf2.jpg">
+                            <img src="./img/optimized/graphic_designs/grf2.webp">
                             <h4>Magazine &amp; Catalogue Layout</h4>
                         </div>
                     </a>
-                    <a href="./img/graphic_designs/grf3.jpg" data-lightbox="print" class="graphic-design-lightbox">
+                    <a href="./img/optimized/graphic_designs/grf3.webp" data-lightbox="print" class="graphic-design-lightbox">
                         <div class="graphic-design">
-                            <img src="./img/graphic_designs/grf3.jpg">
+                            <img src="./img/optimized/graphic_designs/grf3.webp">
                             <h4>Print &amp; Web Advertising</h4>
                         </div>
                     </a>
-                    <a href="./img/graphic_designs/grf4.jpg" data-lightbox="vec" class="graphic-design-lightbox">
+                    <a href="./img/optimized/graphic_designs/grf4.webp" data-lightbox="vec" class="graphic-design-lightbox">
                         <div class="graphic-design">
-                            <img src="./img/graphic_designs/grf4.jpg">
+                            <img src="./img/optimized/graphic_designs/grf4.webp">
                             <h4>Vector Graphics &amp; Image Editing</h4>
                         </div>
                     </a>
@@ -290,29 +292,62 @@
 
             </div>
 
+            <!-- Extra lightbox gallery images: these don't show on the page,
+                 they're the "next" images when you click a Graphic Design tile -->
+            <div hidden>
+                <a href="./img/optimized/graphic_designs/promo1.webp" data-lightbox="promo"></a>
+                <a href="./img/optimized/graphic_designs/promo2.webp" data-lightbox="promo"></a>
+                <a href="./img/optimized/graphic_designs/promo3.webp" data-lightbox="promo"></a>
+                <a href="./img/optimized/graphic_designs/promo4.webp" data-lightbox="promo"></a>
+                <a href="./img/optimized/graphic_designs/promo5.webp" data-lightbox="promo"></a>
+                <a href="./img/optimized/graphic_designs/promo6.webp" data-lightbox="promo"></a>
+                <a href="./img/optimized/graphic_designs/promo7.webp" data-lightbox="promo"></a>
+
+                <a href="./img/optimized/graphic_designs/mag1.webp" data-lightbox="mag"></a>
+                <a href="./img/optimized/graphic_designs/mag2.webp" data-lightbox="mag"></a>
+                <a href="./img/optimized/graphic_designs/mag3.webp" data-lightbox="mag"></a>
+
+                <a href="./img/optimized/graphic_designs/print1.webp" data-lightbox="print"></a>
+                <a href="./img/optimized/graphic_designs/print2.webp" data-lightbox="print"></a>
+                <a href="./img/optimized/graphic_designs/print3.webp" data-lightbox="print"></a>
+
+                <a href="./img/optimized/graphic_designs/vec1.webp" data-lightbox="vec"></a>
+                <a href="./img/optimized/graphic_designs/vec2.webp" data-lightbox="vec"></a>
+                <a href="./img/optimized/graphic_designs/vec3.webp" data-lightbox="vec"></a>
+                <a href="./img/optimized/graphic_designs/vec4.webp" data-lightbox="vec"></a>
+            </div>
+
+          </section>
+
+          <section class="tab" data-tab="contact">
+
+            <div class="content-group">
+                <h3>Contact</h3>
+
+                <ul class="contact-list">
+                    <li>
+                        <a href="mailto:tiffany.thoreson@gmail.com">tiffany.thoreson@gmail.com</a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/in/tiffany-thoreson-0b995745/">
+                            <img src="./img/optimized/linkedin.webp" style="width: 34px; height: 30px;">
+                            LinkedIn
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://ipsum.artstation.com/">
+                            <img src="./img/optimized/artstation_logo.webp" style="width: 30px; height: 30px;">
+                            ArtStation
+                        </a>
+                    </li>
+                    <li>
+                        <a href="resume/Resume2026_TiffanyThoreson.pdf" class="cv">CV</a>
+                    </li>
+                </ul>
+            </div>
+
+          </section>
 
         </div>
-
-        <!-- Galleries -->
-        <a href="./img/graphic_designs/promo1.jpg" data-lightbox="promo" display="hidden" />
-        <a href="./img/graphic_designs/promo2.jpg" data-lightbox="promo" display="hidden" />
-        <a href="./img/graphic_designs/promo3.jpg" data-lightbox="promo" display="hidden" />
-        <a href="./img/graphic_designs/promo4.jpg" data-lightbox="promo" display="hidden" />
-        <a href="./img/graphic_designs/promo5.jpg" data-lightbox="promo" display="hidden" />
-        <a href="./img/graphic_designs/promo6.jpg" data-lightbox="promo" display="hidden" />
-        <a href="./img/graphic_designs/promo7.jpg" data-lightbox="promo" display="hidden" />
-
-        <a href="./img/graphic_designs/mag1.jpg" data-lightbox="mag" display="hidden" />
-        <a href="./img/graphic_designs/mag2.jpg" data-lightbox="mag" display="hidden" />
-        <a href="./img/graphic_designs/mag3.jpg" data-lightbox="mag" display="hidden" />
-
-        <a href="./img/graphic_designs/print1.jpg" data-lightbox="print" display="hidden" />
-        <a href="./img/graphic_designs/print2.jpg" data-lightbox="print" display="hidden" />
-        <a href="./img/graphic_designs/print3.jpg" data-lightbox="print" display="hidden" />
-
-        <a href="./img/graphic_designs/vec1.jpg" data-lightbox="vec" display="hidden" />
-        <a href="./img/graphic_designs/vec2.jpg" data-lightbox="vec" display="hidden" />
-        <a href="./img/graphic_designs/vec3.jpg" data-lightbox="vec" display="hidden" />
-        <a href="./img/graphic_designs/vec4.jpg" data-lightbox="vec" display="hidden" />
     </body>
 </html>
