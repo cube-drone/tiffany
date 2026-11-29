@@ -143,7 +143,32 @@
             </div>
 
             <div class="content-group">
-                <hr/>
+                <h3>Gallery</h3>
+
+                <!-- 3 columns of 16:9 frames, ordered as a colour gradient:
+                     green > teal > blue > violet > purple-pink > orange.
+                     Thumbnails are 512x288 (2x the tile size). -->
+                <div class="gallery-3-grid">
+                    <a href="./img/optimized/gallery/fullsize/ldp-czernobog.webp" data-lightbox="gallery"><img src="./img/optimized/gallery/thumbs/ldp-czernobog.webp"></a>
+                    <a href="./img/optimized/gallery/fullsize/nemo-pirateship2.webp" data-lightbox="gallery"><img src="./img/optimized/gallery/thumbs/nemo-pirateship2.webp"></a>
+                    <a href="./img/optimized/gallery/fullsize/tup-arctic.webp" data-lightbox="gallery"><img src="./img/optimized/gallery/thumbs/tup-arctic.webp"></a>
+
+                    <a href="./img/optimized/gallery/fullsize/zom-seabrook.webp" data-lightbox="gallery"><img src="./img/optimized/gallery/thumbs/zom-seabrook.webp"></a>
+                    <a href="./img/optimized/gallery/fullsize/mlp-mountain2.webp" data-lightbox="gallery"><img src="./img/optimized/gallery/thumbs/mlp-mountain2.webp"></a>
+                    <a href="./img/optimized/gallery/fullsize/zom-moon2.webp" data-lightbox="gallery"><img src="./img/optimized/gallery/thumbs/zom-moon2.webp"></a>
+
+                    <a href="./img/optimized/gallery/fullsize/zom-space3.webp" data-lightbox="gallery"><img src="./img/optimized/gallery/thumbs/zom-space3.webp"></a>
+                    <a href="./img/optimized/gallery/fullsize/zom-sunset.webp" data-lightbox="gallery"><img src="./img/optimized/gallery/thumbs/zom-sunset.webp"></a>
+                    <a href="./img/optimized/gallery/fullsize/mlp-bridlewood2.webp" data-lightbox="gallery"><img src="./img/optimized/gallery/thumbs/mlp-bridlewood2.webp"></a>
+
+                    <a href="./img/optimized/gallery/fullsize/coco-afterlife3.webp" data-lightbox="gallery"><img src="./img/optimized/gallery/thumbs/coco-afterlife3.webp"></a>
+                    <a href="./img/optimized/gallery/fullsize/coco-afterlife2.webp" data-lightbox="gallery"><img src="./img/optimized/gallery/thumbs/coco-afterlife2.webp"></a>
+                    <a href="./img/optimized/gallery/fullsize/zom-sunset2.webp" data-lightbox="gallery"><img src="./img/optimized/gallery/thumbs/zom-sunset2.webp"></a>
+                </div>
+            </div>
+
+            <div class="content-group">
+                <h3>Credits</h3>
 
                 <div class="poster-grid">
                     <div class="movie-poster">
@@ -182,7 +207,7 @@
             </div>
 
             <div class="content-group">
-                <hr/>
+                <h3>Credits</h3>
 
                 <div class="poster-grid">
                     <div class="movie-poster">
@@ -228,35 +253,36 @@
             <div class="content-group">
                 <h3>Personal Projects</h3>
 
-                <div class="wide-2-grid">
-
-                    <a href="./img/optimized/fullsize/prs1.webp" data-lightbox="personal"><img src="./img/optimized/captures/prs1.webp"></a>
-                    <a href="./img/optimized/fullsize/prs2.webp" data-lightbox="personal"><img src="./img/optimized/captures/prs2.webp"></a>
-                    <a href="./img/optimized/fullsize/prs3.webp" data-lightbox="personal"><img src="./img/optimized/captures/prs3.webp"></a>
-                    <a href="./img/optimized/fullsize/prs4.webp" data-lightbox="personal"><img src="./img/optimized/captures/prs4.webp"></a>
-                </div>
-
+                <!-- 4 columns, every row 270px tall. class="span-2" makes a tile two columns wide.
+                     Thumbnails are pre-cropped: 370x540 for single tiles, 780x540 for span-2 tiles. -->
                 <div class="tall-4-grid">
-                    <a href="./img/optimized/fullsize/prs5.webp" data-lightbox="personal"><img src="./img/optimized/captures/prs5.webp"></a>
-                    <a href="./img/optimized/fullsize/prs6.webp" data-lightbox="personal"><img src="./img/optimized/captures/prs6.webp"></a>
-                    <a href="./img/optimized/fullsize/prs7.webp" data-lightbox="personal"><img src="./img/optimized/captures/prs7.webp"></a>
-                    <img src="./img/optimized/captures/prs8.webp">
+                    <!-- data-title is the caption shown when the image is opened (lightbox) -->
+
+                    <!-- row 1: verticals (antler girl moved up to balance the row) -->
+                    <a href="./img/optimized/fullsize/cloud-study-sunset-beach.webp" data-lightbox="personal" data-title="Speed-paint: Finn &amp; Jake"><img src="./img/optimized/captures/cloud-study-sunset-beach.webp" alt="Speed-paint: Finn &amp; Jake"></a>
+                    <a href="./img/optimized/fullsize/cloud-study-mountain.webp" data-lightbox="personal" data-title="Speed-paint: Mountain in Clouds"><img src="./img/optimized/captures/cloud-study-mountain.webp" alt="Speed-paint: Mountain in Clouds"></a>
+                    <a href="./img/optimized/fullsize/cloud-study-iron-giant.webp" data-lightbox="personal" data-title="Iron Giant"><img src="./img/optimized/captures/cloud-study-iron-giant.webp" alt="Iron Giant"></a>
+                    <a href="./img/optimized/fullsize/prs6.webp" data-lightbox="personal" data-title="Druid Watercolor"><img src="./img/optimized/captures/prs6.webp" alt="Druid Watercolor"></a>
+
+                    <!-- row 2: wides -->
+                    <a href="./img/optimized/fullsize/speedpaint-002-living-room.webp" data-lightbox="personal" data-title="Speed Paint: Malone Living Room" class="span-2"><img src="./img/optimized/captures/speedpaint-002-living-room.webp" alt="Speed Paint: Malone Living Room"></a>
+                    <a href="./img/optimized/fullsize/bespin-group.webp" data-lightbox="personal" data-title="Cloud Study" class="span-2"><img src="./img/optimized/captures/bespin-group.webp" alt="Cloud Study"></a>
+
+                    <!-- row 3 -->
+                    <a href="./img/optimized/fullsize/prs1.webp" data-lightbox="personal" data-title="ThinkTank 3D Portfolio Project" class="span-2"><img src="./img/optimized/captures/prs1-wide.webp" alt="ThinkTank 3D Portfolio Project"></a>
+                    <a href="./img/optimized/fullsize/prs5.webp" data-lightbox="personal" data-title="Texture Study"><img src="./img/optimized/captures/prs5.webp" alt="Texture Study"></a>
+                    <a href="./img/optimized/fullsize/prs7.webp" data-lightbox="personal" data-title="birb"><img src="./img/optimized/captures/prs7.webp" alt="birb"></a>
                 </div>
             </div>
 
             <div class="content-group">
-                <h3>Inktober Daily Drawings</h3>
+                <h3>Daily Drawing Challenge</h3>
 
                 <div class="square-4-grid">
-                    <a href="./img/optimized/speed_sketch_2025/coffee.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/coffee.webp"></a>
-                    <a href="./img/optimized/speed_sketch_2025/ethereal.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/ethereal.webp"></a>
-                    <a href="./img/optimized/speed_sketch_2025/candle.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/candle.webp"></a>
-                    <a href="./img/optimized/speed_sketch_2025/wheat.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/wheat.webp"></a>
-                    <a href="./img/optimized/speed_sketch_2025/swamp.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/swamp.webp"></a>
-                    <a href="./img/optimized/speed_sketch_2025/dead.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/dead.webp"></a>
-                    <a href="./img/optimized/speed_sketch_2025/growth.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/growth.webp"></a>
-                    <a href="./img/optimized/speed_sketch_2025/sword.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/sword.webp"></a>
-                    <a href="./img/optimized/speed_sketch_2025/plague.webp" data-lightbox="inktober"><img src="./img/optimized/speed_sketch_2025/plague.webp"></a>
+                    <a href="./img/optimized/speed_sketch_2025/coffee.webp" data-lightbox="daily"><img src="./img/optimized/speed_sketch_2025/coffee.webp"></a>
+                    <a href="./img/optimized/speed_sketch_2025/wheat.webp" data-lightbox="daily"><img src="./img/optimized/speed_sketch_2025/wheat.webp"></a>
+                    <a href="./img/optimized/speed_sketch_2025/growth.webp" data-lightbox="daily"><img src="./img/optimized/speed_sketch_2025/growth.webp"></a>
+                    <a href="./img/optimized/speed_sketch_2025/plague.webp" data-lightbox="daily"><img src="./img/optimized/speed_sketch_2025/plague.webp"></a>
                 </div>
             </div>
 
